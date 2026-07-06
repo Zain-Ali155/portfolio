@@ -1,0 +1,43 @@
+.about{
+    background:#111827;
+}
+
+.about h3{
+    font-size:32px;
+    font-weight:700;
+}
+
+.about p{
+    color:#CBD5E1;
+    line-height:1.9;
+}
+
+.about-card{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    background:#1E293B;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.about-card:hover{
+    transform:translateY(-8px);
+    border:1px solid #3B82F6;
+}
+
+.about-icon{
+    font-size:35px;
+    color:#3B82F6;
+}
+
+.about-card h5{
+    margin-bottom:5px;
+    color:white;
+}
+
+.about-card p{
+    margin:0;
+}

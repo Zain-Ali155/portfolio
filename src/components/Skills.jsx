@@ -1,0 +1,64 @@
+import "../styles/skills.css";
+import { motion } from "framer-motion";
+import {
+  FaHtml5,
+  FaCss3Alt,
+  FaJs,
+  FaBootstrap,
+  FaReact,
+  FaWordpress,
+  FaFigma,
+} from "react-icons/fa";
+
+const skills = [
+  { icon: <FaHtml5 />, title: "HTML5" },
+  { icon: <FaCss3Alt />, title: "CSS3" },
+  { icon: <FaJs />, title: "JavaScript" },
+  { icon: <FaBootstrap />, title: "Bootstrap" },
+  { icon: <FaReact />, title: "React.js" },
+  { icon: <FaWordpress />, title: "WordPress" },
+  { icon: <FaFigma />, title: "Figma" },
+];
+
+function Skills() {
+  return (
+    <section id="skills" className="skills py-5">
+      <div className="container">
+
+        <motion.h2
+          className="section-title"
+          initial={{ opacity: 0, y: -40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          viewport={{ once: true }}
+        >
+          My <span className="text-primary">Skills</span>
+        </motion.h2>
+
+        <div className="row g-4">
+          {skills.map((skill, index) => (
+            <motion.div
+              key={index}
+              className="col-md-4 col-lg-3"
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ delay: index * 0.1 }}
+              viewport={{ once: true }}
+            >
+              <div className="skill-card">
+                <div className="skill-icon">
+                  {skill.icon}
+                </div>
+
+                <h5>{skill.title}</h5>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+
+      </div>
+    </section>
+  );
+}
+
+export default Skills;
