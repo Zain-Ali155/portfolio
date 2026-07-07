@@ -7,7 +7,7 @@ const projects = [
       "A responsive fitness management website developed using React.js as a team project.",
     technologies: ["React.js", "Bootstrap", "JavaScript"],
     live: "#",
-    github: "#",
+    github: "https://github.com/Zain-Ali155/fitness-tracker",
   },
 
   {
@@ -28,8 +28,8 @@ const projects = [
     description:
       "A responsive greeting cards website created using HTML, CSS, Bootstrap and JavaScript.",
     technologies: ["HTML", "CSS", "Bootstrap", "JavaScript"],
-    live: "#",
-    github: "#",
+    live: "https://greeting-card-website.netlify.app",
+    github: "https://github.com/Zain-Ali155/greeting-card-website",
   },
 
   {
