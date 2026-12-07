@@ -42,6 +42,12 @@ function Navbar() {
             </li>
 
             <li className="nav-item">
+              <a className="nav-link" href="#experience">
+                Experience
+              </a>
+            </li>
+
+            <li className="nav-item">
               <a className="nav-link" href="#projects">
                 Projects
               </a>
@@ -56,6 +62,7 @@ function Navbar() {
             <li className="nav-item ms-lg-3">
               <a
                 href="/cv.pdf"
+                download="Zain_Ali_CV.pdf"
                 className="btn btn-primary rounded-pill px-4"
               >
                 <FaDownload className="me-2" />

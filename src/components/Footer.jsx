@@ -21,13 +21,13 @@ function Footer() {
         </h2>
 
         <p className="footer-text">
-          Frontend Developer passionate about building modern,
-          responsive and user-friendly web applications.
+          MERN stack and Agentic AI developer building full-stack applications,
+          REST APIs, cloud storage features, and responsive user experiences.
         </p>
 
         <div className="footer-icons">
 
-          <a href="#">
+          <a href="https://github.com/Zain-Ali155" target="_blank" rel="noreferrer">
             <FaGithub />
           </a>
 

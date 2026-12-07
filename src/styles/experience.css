@@ -1,0 +1,11 @@
+.experience{background:#0F172A}
+.experience-card{max-width:900px;margin:0 auto;padding:32px;background:#1E293B;border:1px solid rgba(148,163,184,.16);border-radius:20px;box-shadow:0 18px 45px rgba(2,6,23,.18)}
+.experience-card-top{display:flex;gap:20px;align-items:flex-start}
+.experience-icon{width:54px;height:54px;flex:0 0 54px;display:grid;place-items:center;border-radius:16px;background:rgba(59,130,246,.14);color:#60A5FA;font-size:22px}
+.experience-period{margin:0 0 6px;color:#60A5FA;font-size:.9rem;font-weight:600;letter-spacing:.03em}
+.experience-card h3{margin:0 0 8px;color:#fff;font-size:1.45rem;font-weight:700}
+.experience-company{margin:0;color:#E2E8F0;font-weight:600}
+.experience-company span{display:inline-flex;align-items:center;gap:7px;margin-left:10px;color:#94A3B8;font-weight:400}
+.experience-highlights{margin:24px 0 0;padding-left:75px;color:#CBD5E1;line-height:1.8}
+.experience-highlights li+li{margin-top:8px}
+@media(max-width:575px){.experience-card{padding:23px}.experience-card-top{gap:14px}.experience-icon{width:44px;height:44px;flex-basis:44px}.experience-card h3{font-size:1.2rem}.experience-company span{margin:7px 0 0;display:flex}.experience-highlights{padding-left:19px}}

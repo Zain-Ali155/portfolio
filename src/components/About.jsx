@@ -1,4 +1,3 @@
-import "../styles/about.css";
 import { FaGraduationCap, FaCode, FaLaptopCode, FaMapMarkerAlt } from "react-icons/fa";
 import { motion } from "framer-motion";
 import "../styles/about.css";
@@ -30,14 +29,14 @@ function About() {
           >
 
             <h3 className="mb-3">
-              Frontend Developer
+              MERN Stack &amp; Agentic AI Developer
             </h3>
 
             <p>
-              I am a passionate Frontend Developer with knowledge of HTML,
-              CSS, JavaScript, Bootstrap, React.js, WordPress and Figma.
-              I enjoy building responsive, modern and user-friendly web
-              applications and continuously improving my development skills.
+              I am a full-stack developer with hands-on industry experience
+              building web applications with MongoDB, Express.js, React.js,
+              Node.js, Next.js and TypeScript. I enjoy creating useful products,
+              integrating REST APIs and cloud storage, and exploring Agentic AI.
             </p>
 
           </motion.div>
@@ -54,7 +53,7 @@ function About() {
                   <FaGraduationCap className="about-icon"/>
                   <div>
                       <h5>Education</h5>
-                      <p>Diploma in Software Engineering</p>
+                      <p>Diploma in Software Engineering (ADSE), Aptech Learning</p>
                   </div>
               </div>
 
@@ -62,7 +61,7 @@ function About() {
                   <FaLaptopCode className="about-icon"/>
                   <div>
                       <h5>Projects</h5>
-                      <p>4+ Academic Projects Completed</p>
+                      <p>Full-stack and frontend applications</p>
                   </div>
               </div>
 
@@ -70,7 +69,7 @@ function About() {
                   <FaCode className="about-icon"/>
                   <div>
                       <h5>Specialization</h5>
-                      <p>Frontend Development</p>
+                      <p>MERN stack, Next.js &amp; Agentic AI</p>
                   </div>
               </div>
 

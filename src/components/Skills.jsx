@@ -6,7 +6,13 @@ import {
   FaJs,
   FaBootstrap,
   FaReact,
-  FaWordpress,
+  FaCode,
+  FaNodeJs,
+  FaDatabase,
+  FaServer,
+  FaRobot,
+  FaGitAlt,
+  FaGithub,
   FaFigma,
 } from "react-icons/fa";
 
@@ -16,7 +22,14 @@ const skills = [
   { icon: <FaJs />, title: "JavaScript" },
   { icon: <FaBootstrap />, title: "Bootstrap" },
   { icon: <FaReact />, title: "React.js" },
-  { icon: <FaWordpress />, title: "WordPress" },
+  { icon: <FaCode />, title: "Next.js & TypeScript" },
+  { icon: <FaNodeJs />, title: "Node.js" },
+  { icon: <FaServer />, title: "Express.js & REST APIs" },
+  { icon: <FaDatabase />, title: "MongoDB & Mongoose" },
+  { icon: <FaDatabase />, title: "Supabase Storage" },
+  { icon: <FaRobot />, title: "Agentic AI" },
+  { icon: <FaGitAlt />, title: "Git" },
+  { icon: <FaGithub />, title: "GitHub" },
   { icon: <FaFigma />, title: "Figma" },
 ];
 

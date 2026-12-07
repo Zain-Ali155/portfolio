@@ -62,13 +62,13 @@ function Projects() {
                       Live Demo
                     </a>
 
-                    <a
+                    {project.github && <a
                       href={project.github}
                       className="btn btn-outline-light"
                     >
                       <FaGithub />
                       GitHub
-                    </a>
+                    </a>}
 
                   </div>
 

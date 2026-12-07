@@ -56,7 +56,7 @@ function Contact() {
                 <FaGithub className="contact-icon"/>
                 <div>
                   <h5>GitHub</h5>
-                  <p>github.com/zain</p>
+                  <p><a href="https://github.com/Zain-Ali155" target="_blank" rel="noreferrer">github.com/Zain-Ali155</a></p>
                 </div>
               </div>
 

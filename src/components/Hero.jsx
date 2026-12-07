@@ -20,19 +20,21 @@ function Hero() {
           </h1>
 
           <h3 className="text-secondary mb-3">
-            Frontend Developer
+            MERN Stack &amp; Agentic AI Developer
           </h3>
 
           <p className="text-light">
-            Passionate Frontend Developer with knowledge of HTML, CSS,
-            JavaScript, Bootstrap, React.js, WordPress and Figma.
-            I enjoy building responsive and user-friendly websites.
+            Full-stack developer with hands-on industry experience building web
+            applications with the MERN stack, Next.js and TypeScript. I build REST
+            APIs, cloud storage features and responsive user interfaces, and have
+            contributed to Agentic AI workflows.
           </p>
 
           <div className="mt-4">
 
             <a
               href="/cv.pdf"
+              download="Zain_Ali_CV.pdf"
               className="btn btn-primary me-3 px-4 py-2"
             >
               <FaDownload className="me-2" />
