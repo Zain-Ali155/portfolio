@@ -18,7 +18,7 @@ const projects = [
       "A full-stack cloud file manager for uploading, organizing, downloading, and previewing files. Supports PDF, DOCX, and PPTX documents with interactive slide navigation.",
     technologies: ["Next.js", "TypeScript", "Express.js", "MongoDB Atlas", "Supabase Storage"],
     live: "https://squitdriveapp.vercel.app/",
-    github: null,
+    github: "https://github.com/Zain-Ali155/squit_drive_app",
   },
 
   {
